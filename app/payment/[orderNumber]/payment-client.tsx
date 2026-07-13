@@ -343,7 +343,7 @@ export function PaymentClient({ initialOrder, initialSignedReceiptUrl }: Payment
                     <p className="text-sm font-semibold">Payment Details</p>
                     <div className="space-y-1 text-xs text-muted-foreground">
                       <p>Bank: KBZPay / WavePay</p>
-                      <p>Account Name: Min Lwin Oo</p>
+                      <p>Account Name: Gaming Careers.Shop</p>
                       <div className="flex items-center justify-center gap-1.5">
                         <p>Phone:</p>
                         <button
